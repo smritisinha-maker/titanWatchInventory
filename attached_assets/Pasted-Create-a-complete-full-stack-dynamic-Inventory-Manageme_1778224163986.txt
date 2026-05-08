@@ -1,0 +1,214 @@
+Create a complete full-stack dynamic Inventory Management Application for a Titan Watch Store chain.
+
+Tech Stack:
+
+Frontend: Angular (latest version)
+Backend: .NET Core Web API
+Database: MySQL
+Authentication: JWT-based authentication
+ORM: Entity Framework Core
+Architecture: Clean and modular architecture
+
+Application Requirements:
+
+The application must be fully dynamic and database-driven.
+No hardcoded products, stores, users, inventory counts, or dashboard values.
+
+Implement the following modules:
+
+Authentication Module
+Sign Up page
+Sign In page
+JWT authentication
+Password hashing
+Role-based authentication
+Logout functionality
+Protected routes in Angular
+
+Roles:
+
+Admin
+Store Manager
+Dashboard Module
+Create a responsive dashboard with:
+Total products
+Total inventory count
+Low stock products
+Out of stock products
+Store-wise inventory summary
+Charts and analytics
+Recent inventory activities
+
+All dashboard data must come dynamically from APIs and database.
+
+Product Management Module
+Features:
+Add product
+Edit product
+Delete product
+View product list
+Search products
+Filter products
+Pagination
+Product image upload
+
+Product fields:
+
+Product Name
+Brand
+SKU
+Category
+Gender
+Price
+Description
+Warranty
+Strap Type
+Dial Color
+Image URL
+Store Management Module
+Features:
+Add store
+Edit store
+Delete store
+View stores
+Assign manager to store
+
+Store fields:
+
+Store Name
+Location
+Address
+Contact Number
+Inventory Management Module
+Features:
+Add stock
+Update stock quantity
+Store-wise inventory tracking
+Transfer stock between stores
+Low stock alert system
+Inventory history tracking
+Audit logs
+
+Inventory must be maintained separately for each store.
+
+User Management Module
+Admin should be able to:
+Create users
+Assign roles
+Activate/deactivate users
+Assign stores to managers
+Database Design
+Create MySQL tables dynamically using Entity Framework migrations.
+
+Required tables:
+
+Users
+Roles
+Stores
+Products
+Inventory
+InventoryHistory
+
+Use proper foreign keys and relationships.
+
+Backend Requirements (.NET)
+RESTful APIs
+Repository pattern
+Service layer
+DTOs
+Middleware for exception handling
+JWT middleware
+Validation handling
+Proper HTTP status codes
+Async/await everywhere
+
+Folder Structure:
+
+Controllers
+Services
+Repositories
+Models
+DTOs
+Middleware
+Helpers
+Data
+Frontend Requirements (Angular)
+Create a modern responsive UI using Angular Material or Bootstrap.
+
+Pages:
+
+Login
+Signup
+Dashboard
+Product Management
+Store Management
+Inventory Management
+User Management
+
+Frontend Features:
+
+Angular routing
+Lazy loading
+Route guards
+Reactive forms
+API services
+Reusable components
+Dynamic tables
+Search/filter/sort
+Pagination
+Toast notifications
+Loading spinners
+UI/UX Requirements
+Design should be:
+Modern
+Responsive
+Professional
+Clean admin dashboard style
+
+Include:
+
+Sidebar navigation
+Top navbar
+Cards
+Charts
+Tables
+Modal forms
+Dynamic Requirements
+Everything must come from APIs and database:
+Products
+Stores
+Inventory
+Dashboard analytics
+Users
+Roles
+Stock counts
+
+Do not use static JSON or hardcoded arrays.
+
+Additional Requirements
+Use environment configuration files
+Add seed data support
+Add proper error handling
+Add logging
+Use clean code practices
+Add comments where necessary
+Add Swagger documentation for APIs
+Deliverables
+Generate:
+Complete backend source code
+Complete Angular frontend source code
+MySQL schema/migrations
+API documentation
+Setup instructions
+Environment configuration
+Sample seed data
+Optional Enhancements
+If possible, also implement:
+Barcode support
+Export inventory to Excel/PDF
+Dark mode
+Real-time stock updates
+Image upload support
+Dashboard analytics charts
+
+The application should be production-ready, scalable, modular, and fully functional end-to-end.
